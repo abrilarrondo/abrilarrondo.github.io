@@ -29,7 +29,7 @@
   align-self: center;
   .select-menu {
     display: none;
-    max-width: 300px;
+    max-width: 200px;
     margin-left: auto;
     margin-right: auto;
     ul {
@@ -56,7 +56,7 @@
   }
   .select-buttons {
     justify-content: space-between;
-    max-width: 500px;
+    width: 100%;
     display: flex;
     flex-flow: row nowrap;
     align-content: center;
