@@ -1,0 +1,153 @@
+---
+# Feel free to add content and custom Front Matter to this file.
+# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
+
+layout: default
+title: Projects
+permalink: /projects/
+---
+
+<div class="projects-wrapper">
+  <nav class="project-nav desktop">
+    {% include project_list.html%}
+  </nav>
+  <nav class="project-nav mobile">
+    <div class="select-buttons">
+      <button aria-label="previous project" onclick="showProject('prev');"><i class="fa-solid fa-chevron-left"></i></button>
+      <div><button id="toggle-mobile-projects-btn" aria-label="toggle project dropdown" onclick="hideShowProjectSelect()"><i class="fa-solid fa-chevron-down"></i></button><span id="current-project">Show Current Choice Here</span></div>
+      <button aria-label="next project" onclick="showProject('next');"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+    <div class="select-menu">
+      {% include project_list.html%}
+    </div>
+  </nav>
+  <div class="projects-container">
+    <div id="one-call-away" class="project">
+      <h3 class="project-title"><em>One Call Away</em> (2026)</h3>
+      <div class="project-viewer">
+        <div class="embed-wrapper">
+          <iframe
+          src="https://www.youtube-nocookie.com/embed/hE2IT5I0Dl8" 
+          title="&quot;One Call Away&quot; - Lifeline H2HS" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          referrerpolicy="strict-origin-when-cross-origin" 
+          allowfullscreen
+          loading="lazy"></iframe>
+        </div>
+        <a href="https://www.youtube.com/watch?v=hE2IT5I0Dl8" target="_blank" class="link">Watch on YouTube</a>
+      </div>
+      <div class="description">
+        <p>A documentary made with Lifeline Harbour to Hawkesbury Sydney for Creating Documentary (Autumn, 2026). This documentary  explores mental health from the perspective of Lifeline crisis supporters as they investigate stigmas and promote a self-aware, empathetic approach to supporting people in need. I worked as editor in a team of four, and found the critical perspective required for unscripted work very compelling.</p>
+      </div>
+      <div class="reflection">
+        <p>Challenge</p>
+        <p>Resolution/reflection</p>
+      </div>
+    </div>
+    <div id="querida-elvira" class="project">
+      <h3 class="project-title"><em>Querida Elvira</em> (2026)</h3>
+      <div class="project-viewer">
+        <div class="embed-wrapper">
+          <iframe src="https://player.vimeo.com/video/1247453326?autopause=0&amp;player_id=0&amp;app_id=58479" 
+            frameborder="0" 
+            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            style="position:absolute;top:0;left:0;width:100%;height:100%;" 
+            title="Querida Elvira - Archive Documentary 2026"
+            loading="lazy"></iframe>
+            <a href="https://vimeo.com/1247453326?fl=pl&fe=cm" target="_blank" class="link">Watch on Vimeo</a>
+        </div>
+        <script defer src="https://player.vimeo.com/api/player.js"></script>
+      </div>
+      <div class="project-description">
+        <p>A documentary made for Creating Documentary (Autumn, 2026), under the guidelines of only using personal archive material. This documentary dives into the experiences of language and international barriers to cultural and family identities. As the sole editor and videographer, working within these limitations expanded my understanding of the capabilities of the documentary format.</p>
+      </div>
+      <div class="reflection">
+        <p>Challenge</p>
+        <p>Resolution/reflection</p>
+      </div>
+    </div>
+    <div id="symbiotica" class="project">
+      <h3 class="project-title"><em>Symbiotica</em> (2026)</h3>
+      <div class="project-viewer">
+        <div class="embed-wrapper">
+          <iframe frameborder="0" 
+            src="https://itch.io/embed-upload/17701056?color=358dee" 
+            allowfullscreen="" 
+            width="100%"
+            loading="lazy">
+          </iframe>
+        </div>
+        <a href="https://abril-a.itch.io/symbiotica-em" class="link">Play on itch.io</a>
+      </div>
+      <div class="project-description">
+        <p>Made for Experimental Media (Autumn, 2026), this is an interactive web project exploring our relationship to digital space. I was excited by the idea to explore the interactive elements I had already been experimenting for a university-level project.</p>
+      </div>
+      <div class="reflection">
+        <p>Challenge</p>
+        <p>Resolution/reflection</p>
+      </div>
+    </div>
+    <div id="vessel" class="project">
+      <h3 class="project-title"><em>Vessel. Anchor. Conduit.</em> (2024)</h3>
+      <div class="project-viewer">
+        <div class="embed-wrapper">
+          <iframe frameborder="0" src="https://itch.io/embed-upload/14577989?color=0e0f0f" 
+            allowfullscreen="" 
+            width="100%"
+            loading="lazy">
+          </iframe>
+        </div>
+        <a href="https://lizardbrainn.itch.io/vessel-game" class="link">Play on itch.io</a>
+      </div>
+      <div class="project-description">
+        <p>This is a personal (and still ongoing) project that serves as my first foray into programming of any (proper) kind. Play as a cursed fairy tale hero, and fight or follow the tale you've been fated.</p>
+      </div>
+      <div class="reflection">
+        <p>Challenge</p>
+        <p>Resolution/reflection</p>
+      </div>
+    </div>
+    <div id="algaes-advertising-needs-to-change" class="project">
+      <h3 class="project-title"><em>Algae's Advertising Needs to Change</em> (2025)</h3>
+      <div class="project-viewer">
+        <div class="substack-post-embed">
+          <p lang="en-gb">Algae's Advertising Needs to Change by Paul Brown</p>
+          <p>Our Proposal: The "What Algae Can Do For You" Campaign by Will Sork, Will Gorman, and Abril Arrondo</p>
+          <a data-post-link href="https://algalbioeconomyproject.substack.com/p/algaes-advertising-needs-to-change">Read on Substack</a>
+        </div>
+        <script async src="https://substack.com/embedjs/embed.js" charset="utf-8"></script>
+      </div>
+      <div class="project-description">
+        <p>Made for Innovation in Complex Systems (Summer, 2025) this was a group proposal developed to address challenges and opportunities for Australia's Agal Bioeconomy. Bringing a communications perspective to a largely STEM-based subject was a challenging but worthwhile experience.</p>
+      </div>
+      <div class="reflection">
+        <p>Challenge</p>
+        <p>Resolution/reflection</p>
+      </div>
+    </div>
+    <div id="readyas" class="project">
+      <h3 class="project-title"><em>ReadyAs</em> (2025)</h3>
+      <div class="project-viewer">
+        <div class="embed-wrapper">
+          <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" 
+            width="100%" 
+            src="https://embed.figma.com/proto/N4MDAxMVZh1eOq6MT7JK3L/ReadyAs?node-id=1-2&embed-host=share" 
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+        <a href="https://www.figma.com/proto/N4MDAxMVZh1eOq6MT7JK3L?content-scaling=fixed&kind=proto&node-id=1-2&scaling=scale-down" target="_blank" class="link">View on Figma</a>
+      </div>
+      <div class="project-description">
+        <p>Made for Creating and Commercialising Ideas (Spring, 2025) as part of a group project. I worked developing, testing and designing the prototype of our business concept: a life-skills platform for Australian young people. Made using Figma.</p>
+      </div>
+      <div class="reflection">
+        <p>Challenge</p>
+        <p>Resolution/reflection</p>
+      </div>
+    </div>
+  </div>
+</div>
+<script defer src="{{ site.baseurl }}/assets/js/projects-switcher.js"></script>

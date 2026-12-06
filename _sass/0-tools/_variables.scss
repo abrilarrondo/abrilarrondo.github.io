@@ -1,4 +1,28 @@
-$background-color: #e3e0c8;
+$background-color: #f6f8f3;
+$home-doco-folder: #b7aede;
+$home-interactive-folder: #DCCB87;
+$home-research-folder: #7782da;
 
 //fonts
-$mobile-nav-big-font: 22px;
+.smythe-regular {
+  font-family: "Smythe", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.nerko-one-regular {
+  font-family: "Nerko One", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.public-sans-400 {
+  font-family: "Public Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.public-sans-700 {
+  font-family: "Public Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}

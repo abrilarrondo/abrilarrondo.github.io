@@ -30,6 +30,10 @@ github_username: abrilarrondo
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+  - faraday-retry
+  - jekyll-email-protect
+#  - jekyll-time-ago
+#  - jekyll-archives
 #  - jekyll-sass-converter
 sass:
   sass_dir: _sass
@@ -59,3 +63,10 @@ exclude:
   - vendor/gems/
   - vendor/ruby/
   - _dev_stuff/
+
+defaults:
+  - 
+    scope:
+      path: 'assets/**'
+    values:
+      sitemap: false

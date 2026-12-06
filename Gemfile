@@ -17,6 +17,9 @@ gem "github-pages", "~> 232", group: :jekyll_plugins
 group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.12"
   gem 'jekyll-sitemap'
+  gem 'faraday-retry'
+#  gem 'jekyll-time-ago'
+#  gem 'jekyll-archives'
 #  gem 'jekyll-sass-converter'
 end
 

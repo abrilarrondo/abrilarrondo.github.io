@@ -1,0 +1,101 @@
+@import '../0-tools/variables';
+@import '../0-tools/breakpoints';
+
+footer {
+  .footer-top {
+    padding: 10px 20px;
+    display: flex;
+    flex-flow: column nowrap;
+    .footer-links {
+      flex-flow: column nowrap;
+      width: 100%;
+      height: fit-content;
+      img {
+        width: 125px;
+        height: auto;
+      }
+      .text-links {
+        display: flex;
+        flex-flow: row wrap;
+        justify-items: start;
+        width: 100%;
+        gap: 0px 10px;
+        p {
+          margin: 4px 0px;
+        }
+      }
+    }
+    p {
+        margin: 0.5em 0;
+      }
+    .footer-acknowledgement {
+      height: fit-content;
+      width: fit-content;
+      align-content: start;
+      align-self: start;
+      padding: 0px;
+      margin: 0px;
+      p {
+        margin: 0px;
+        padding: 0px;
+        height: max-content;
+      }
+    }
+  }
+  .footer-bottom {
+    padding: 5px 20px;
+    p {
+      margin: 0px;
+      padding: 0px;
+    }
+  }
+}
+
+@media screen and (min-width: 640px) {
+footer {
+  .footer-top {
+    padding: 10px 20px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: space-around;
+    .footer-links {
+      width: min-content;
+      img {
+        width: 125px;
+        height: auto;
+      }
+      .text-links {
+        display: flex;
+        justify-items: start;
+        flex-flow: column wrap;
+        gap: 0px;
+        width: fit-content;
+        p {
+          margin: 4px 0px;
+        }
+      }
+    }
+    p {
+        margin: 0.5em 0;
+      }
+    .footer-acknowledgement {
+      align-self: end;
+      height: 53.33px;
+      width: fit-content;
+      padding: 0px 10px;
+      align-content: start;
+      p {
+        padding: 0xp;
+        margin: 0px 10px;
+      }
+    }
+  }
+  .footer-bottom {
+    padding: 5px 20px;
+    p {
+      margin: 0px;
+      padding: 0px;
+    }
+  }
+}
+}

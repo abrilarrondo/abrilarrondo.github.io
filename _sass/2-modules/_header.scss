@@ -2,9 +2,14 @@
 @import '0-tools/_breakpoints';
 
 header {
+  z-index: 10;
+  background-color: $background-color;
+  position: sticky;
+  top: 0;
+  left: 0;
   margin: 0;
   width: 100%;
-  height: 88px;
+  height: 50px;
   display: flex;
   flex-flow: row wrap;
   align-items: center;
@@ -15,6 +20,10 @@ header {
   }
   nav {
     display: none;
+    font-weight: 700;
+    a:focus, a:hover {
+      text-decoration: underline;
+    }
   }
   .mobile-nav-toggle {
     background: none;
@@ -64,6 +73,7 @@ header {
 }
 
 .mobile-nav {
+  z-index: 9;
   background-color: $background-color;
   display: none;
   width: 100%;
@@ -80,6 +90,7 @@ header {
     padding: 0px;
     margin: 0px;
     li {
+      /*
       width: 140px;
       height: 60px;
       margin: 5px 0px;
@@ -97,7 +108,28 @@ header {
           padding: 0.1em;
           background-color: $background-color;
           border-radius: 5px;
-          font-size: $mobile-nav-big-font;
+        }
+      }
+      */
+      width: fit-content;
+      height: fit-content;
+      margin: 5px 0px;
+      a {
+        display: inline-block;
+        text-decoration: none;
+        color: #000000;
+        font-weight: 700;
+        height: 100%;
+        width: 100%;
+        margin: 0.5em 1em;
+        text-align: center;
+        align-content: center;
+        span {
+          height: fit-content;
+          width: fit-content;
+        }
+        &:focus, &:hover {
+          text-decoration: underline;
         }
       }
     }
@@ -110,6 +142,10 @@ header {
 
 @include gt-sm {
   header {
+    background-color: $background-color;
+    position: sticky;
+    top: 0;
+    left: 0;
     justify-content: flex-start;
     nav {
       display:block;
@@ -120,7 +156,9 @@ header {
         list-style-type: none;
         flex-flow: row wrap;
         padding: 0;
+        
         li {
+          /*
           width: 80px;
           height: 40px;
           margin: 0.5em 1em;
@@ -137,6 +175,29 @@ header {
               padding: 0.1em;
               background-color: $background-color;
               border-radius: 5px;
+            }
+          }
+          */
+          padding: 0px;
+          width: fit-content;
+          height: fit-content;
+          margin: 5px 15px;
+          justify-content: center;
+          align-content: center;
+          a {
+            display: inline-block;
+            text-decoration: none;
+            color: #000000;
+            height: 100%;
+            width: fit-content;
+            margin: 0em;
+            text-align: center;
+            align-content: center;
+            padding: 0px;
+            span {
+              height: fit-content;
+              width: fit-content;
+              padding: 0px;
             }
           }
         }

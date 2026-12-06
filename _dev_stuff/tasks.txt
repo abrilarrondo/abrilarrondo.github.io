@@ -1,2 +1,10 @@
-[ ]: Fix breakpoints, look and size for mobile
-[ ]: Two css files in "assets" -- difference?
+[X]: Fix breakpoints, look and size for mobile
+[X]: Two css files in "assets" -- difference?
+[ ]: (AFTER THE PORTFOLIO IS UP) Fix sass files setup for different layouts. 
+
+06/12:
+  [X]: Homepage image (replace with text for now)
+  [X]: Homepage links and project images
+  [ ]: What's next buttons
+  [ ]: Upload changes
+  [ ]: Make plan for what to change/reorganise next. 

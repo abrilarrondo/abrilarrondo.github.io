@@ -4,23 +4,152 @@
 
 layout: home
 ---
-<div>
-  <h2>Hi! My name is Abril!</h2>
-  <p>I'm a 2nd year communications student at UTS specialising in post-production.</p>
-  <p>Welcome to my new home on the web! Enjoy looking around and see what I have to offer. </p>
-</div>
-<div>
-  <video>Showreel</video>
-</div>
-<div>
-  <p>Beyond narrative and unscripted content, the same critical eye for detail and communications skills that make me a great editor...</p>
-</div>
-<div>
-  <p>...also give me valuable perspective when developing business and research projects within the creative industries...</p>
-</div>
-<div>
-  <p>I also have a passion for designing interactive and web-based projects borne from my love of text-based adventure games.</p>
-</div>
-<div>
-  <p>Like my work? Shoot me an email at abril.a.arrondo [@] gmail.com</a></p>
+<div class="home-content-wrapper">
+  <div class="home-section introduction">
+    <h2>Hi! My name's Abril!</h2>
+    <p>I'm a second-year communications at UTS student specialising in post-production.</p>
+    <p>Studying a diploma in innovation alongside my degree has given me a unique perspective 
+      on creative work informed by complex systems thinking. As a video editor and assistant 
+      researcher, I've learnt to balance experimental, imaginative possibilities with a 
+      detail-oriented, strategic and realistic approach.</p>
+    <p>This makes me great at turning big ideas into something people will connect with and act on.</p>
+  </div>
+  <!--<div class="home-section big-ideas">
+    <div class="globe-space">
+      <div class="globe">
+        <img src="assets/images/placeholder-circle.png">
+        <p>This makes me great at turning big ideas...</p>
+      </div>
+    </div>
+    <p class="big-ideas-result">...into <span class="sr-only">something</span><span aria-hidden="true" class="globe-target">someth<span id="replaced-i">&#x131;</span>ng</span> people will connect with and act on.</p>
+  </div>-->
+  <div class="home-section projects">
+    <h3>I've worked on all kinds of projects...</h3>
+    <div class="project-folder documentary">
+      <div class="folder-top"><button id="home-doco-tab" class="accordion documentary" onclick="toggleFolder('doco')">Documentaries</button></div>
+      <div id="home-doco-contents" class="folder-content documentary">
+        <div class="project oca left">
+          <div class="image-holder">
+            <img class="project-img" src="/assets/images/OneCallAway_ProjectThmb.png">
+          </div>
+          <div class="title-line">
+            <h4>One Call Away</h4>
+            <p class="role">Editor</p>
+          </div>
+          <p class="desc-text">Australians in crisis can call Lifeline for 24-hours support, free of charge. What's it like to work on the other side of that phone line?</p>
+          <div class="cta"><a href="/projects/#one-call-away">Read more about the project</a></div>
+          <div class="cta"><a href="https://www.youtube.com/watch?v=hE2IT5I0Dl8" target="_blank">Watch it on YouTube</a></div>
+        </div>
+        <div class="project qe right">
+          <div class="image-holder">
+            <img class="project-img" src="/assets/images/QuieridaElvira_ProjectThmb.jpg">
+          </div>
+          <div class="title-line">
+            <h4>Querida Elvira</h4>
+            <p class="role">Videographer & Editor</p>
+          </div>
+          <p class="desc-text">An archive documentary about the messages we leave behind.</p>
+          <div class="cta"><a href="/projects/#querida-elvira">Read more about the project</a></div>
+          <div class="cta"><a href="https://vimeo.com/1247453326?fl=pl&fe=cm" target="_blank">Watch it on Vimeo</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="project-folder interactive">
+      <div class="folder-top"><button id="home-interactive-tab" class="accordion interactive right" onclick="toggleFolder('interactive')">Interactive & Web Projects</button></div>
+      <div id="home-interactive-contents" class="folder-content interactive">
+        <div class="project symb right">
+          <div class="image-holder">
+            <img class="project-img" src="/assets/images/Symbiotica_ProjectThmb.png">
+          </div>
+          <div class="title-line">
+            <h4>Symbiotica</h4>
+            <p class="role">Writer & Developer</p>
+          </div>
+          <p class="subtitle"><em>I can't live without you.</em></p>
+          <p class="desc-text">An interactive webpage about our relationship to digital space. Inspired by the theories of Roy Ascott and Marc Augé.</p>
+          <div class="cta"><a href="/projects/#symbiotica">Read more about the project</a></div>
+          <div class="cta"><a href="https://abril-a.itch.io/symbiotica-em" target="_blank">Play on itch.io</a></div>
+        </div>
+        <div class="project vessel left">
+          <div class="image-holder">
+            <img class="project-img" src="/assets/images/Vessel_ProjectThmb.png">
+          </div>
+          <div class="title-line">
+            <h4>Vessel. Anchor. Conduit.</h4>
+            <p class="role">Writer & Developer</p>
+          </div>
+          <p class="subtitle"><em>You did not choose this life. You were cursed with it.</em></p>
+          <p class="desc-text">A dark choose-your-own-adventure fairy tale I've been working on since 2024. Your fate might already be written, but how much can you change in the telling of it?</p>
+          <div class="cta"><a href="/projects/#vessel">Read more about the project</a></div>
+          <div class="cta"><a href="https://lizardbrainn.itch.io/vessel-game" target="_blank">Play on itch.io</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="project-folder research">
+      <div class="folder-top"><button id="home-research-tab" class="accordion research" onclick="toggleFolder('research')">Industry Proposals</button></div>
+      <div id="home-research-contents" class="folder-content research">
+        <div class="project algae left">
+          <div class="image-holder">
+            <img class="project-img" src="/assets/images/Algae_ProjectThmb.jpg">
+          </div>
+          <div class="title-line">
+            <h4>Algae's Advertising Needs to Change</h4>
+            <p class="role">Co-Writer, Designer</p>
+          </div>
+          <p class="desc-text">A marketing proposal developed in response to industry challenges the development of Australia's algae bio-economy.</p>
+          <div class="cta"><a href="/projects/#algaes-advertising-needs-to-change">Read more about the project</a></div>
+          <div class="cta"><a href="https://algalbioeconomyproject.substack.com/p/algaes-advertising-needs-to-change" target="_blank">Read on Substack</a></div>
+        </div>
+        <div class="project readyas right">
+          <div class="image-holder">
+            <img class="project-img" src="/assets/images/ReadyAs_ProjectThmb.png">
+          </div>
+          <div class="title-line">
+            <h4>ReadyAs</h4>
+            <p class="role">Co-developer, Designer</p>
+          </div>
+          <p>A prototype for a platform building youth skills, pitched in 2025.</p>
+          <div class="cta"><a href="/projects/#readyas">Read more about the project</a></div>
+          <div class="cta"><a href="https://www.figma.com/proto/N4MDAxMVZh1eOq6MT7JK3L/ReadyAs?content-scaling=fixed&kind=proto&node-id=1-2&scaling=scale-down" target="_blank">View on Figma</a></div>
+        </div>
+      </div>
+    </div>
+    </div>
+  <div class="home-section skills">
+    <h3>Tools I use:</h3>
+    <ul>
+      <li>Adobe Premiere Pro, After Effects, and Photoshop</li>
+      <li>HTML, CSS, and JavaScript</li>
+      <li>Blender</li>
+    </ul>
+    <!--<div class="skill">
+      <p>Adobe Premiere</p>
+      <span><span></span></span>
+    </div>
+    <div class="skill">
+      <p>Adobe After Effects and Photoshop</p>
+      <span><span></span></span>
+    </div>
+    <div class="skill">
+      <p>HTML, CSS, and JavaScript</p>
+      <span><span></span></span>
+    </div>
+    <div class="skill">
+      <p>Blender</p>
+      <span><span></span></span>
+    </div>-->
+  </div>
+  <div class="home-section cta">
+    <h3>So, what do you think?</h3>
+    <div class="cta-options">
+      <p><a href="mailto:{{ site.email | encode_email }}">Let's talk!</a></p>
+      <p><a href="/projects/">I want to see more</a></p>
+    </div>
+  </div>
+  <div class="home-section website">
+    <h3>About the Website</h3>
+    <p>You might notice this website is currently quite minimal. This is because it is a recent and active work-in-progress. I've started this project with the goals to improve my web development skills and make a space for myself on the internet.</p>
+    <p>I've made this site using HTML, JS, CSS/SCSS and Jekyll, hosted on Github Pages. It is currently in the stage of a <abbr title="Minimum Viable Product">M.V.P.</abbr> for sharing, feedback and further development. There are many more plans in store.</p>
+    <p>All of the code has been written myself, with the help of various online tutorials and without generative AI. I am self taught, and welcome friendly discussions or feedback via my email.</p>
+  </div>
 </div>
